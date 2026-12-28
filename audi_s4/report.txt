@@ -1,0 +1,4 @@
+car vp_2000_audi_s4  donor vp_am_vantage_07  model 2000_audi_s4.glb
+turn yaw 180 pitch 0 roll 0  scale 0.99933  offset [0.0, 0.1176, 0.0317]
+frames: bumper_f0, bumper_r0, fenders0, headlight0, hood0, interior0, skirts0, taillight0
+passes 122  triangles 141311
