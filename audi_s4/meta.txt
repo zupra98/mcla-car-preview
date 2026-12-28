@@ -1,0 +1,2 @@
+2000 Audi S4 (vp_2000_audi_s4, donor vp_am_vantage_07) - alignment fix
+Fixed: yaw = 180 now ships in parts.txt, every slot has the donor's real bone rest pose (bumper_f0 0 0.35645 -1.90051, hood0 0 0.872981 -0.690739, ...), and glass rides in fenders0 because the Vantage body draws no CarGlass in car space.
